@@ -5,3 +5,4 @@ log.html
 /microblog/*/
 /*/rss.xml
 !/microblog/rss.xml
+!/microblog/page/
