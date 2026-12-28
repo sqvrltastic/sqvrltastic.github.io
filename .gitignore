@@ -2,4 +2,6 @@
 categories.html
 /log/
 log.html
-/updates/
+/microblog/*/
+/*/rss.xml
+!/microblog/rss.xml
